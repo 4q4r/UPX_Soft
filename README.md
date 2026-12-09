@@ -2,9 +2,9 @@
 
 <div align="center">
 
-**Two terminal launchers that run UPX over your drives**
+**Two terminal launchers that run UPX across a drive or a folder**
 
-Pick a scope, let the script walk it, and every `.exe` it finds is compressed in place with `upx --best`.
+Pick a scope, let the script walk it, and every `.exe` it finds is handed to `upx --best` in place.
 
 [![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
